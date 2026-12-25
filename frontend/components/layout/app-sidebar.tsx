@@ -29,11 +29,11 @@ function AppSidebar() {
         <div className='w-64 h-screen shrink-0 text-white border-r border-white/10 flex flex-col items-start justify-between bg-[#0D1117] pl-5 py-5'>
             <div className='flex flex-col items-start gap-8'>
                 <div className="flex items-center gap-2">
-                    <div className="grid grid-cols-2 gap-[3px] w-6 h-6 shrink-0">
-                        <div className="rounded-[3px] bg-gradient-to-br from-sky-400 to-blue-600" />
-                        <div className="rounded-[3px] bg-gradient-to-br from-sky-400 to-blue-600" />
-                        <div className="rounded-[3px] bg-gradient-to-br from-sky-400 to-blue-600" />
-                        <div className="rounded-[3px] bg-gradient-to-br from-sky-400 to-blue-600" />
+                    <div className="grid grid-cols-2 gap-0.75 w-6 h-6 shrink-0">
+                        <div className="rounded-[3px] bg-linear-to-br from-sky-400 to-blue-600" />
+                        <div className="rounded-[3px] bg-linear-to-br from-sky-400 to-blue-600" />
+                        <div className="rounded-[3px] bg-linear-to-br from-sky-400 to-blue-600" />
+                        <div className="rounded-[3px] bg-linear-to-br from-sky-400 to-blue-600" />
                     </div>
                     <h1 className="text-xl font-semibold">FakeOS</h1>
                 </div>
